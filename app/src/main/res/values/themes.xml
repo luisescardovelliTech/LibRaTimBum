@@ -1,0 +1,154 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Um único tema claro: a identidade da biblioteca mágica não muda no modo noturno. -->
+    <style name="Base.Theme.LibRaTimBum" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/roxo_secundario</item>
+        <item name="colorOnPrimary">@color/creme</item>
+        <item name="colorPrimaryContainer">@color/roxo_profundo</item>
+        <item name="colorOnPrimaryContainer">@color/creme</item>
+        <item name="colorSecondary">@color/amarelo_dourado</item>
+        <item name="colorOnSecondary">@color/roxo_profundo</item>
+        <item name="colorSecondaryContainer">@color/creme_escuro</item>
+        <item name="colorOnSecondaryContainer">@color/roxo_profundo</item>
+        <item name="colorTertiary">@color/verde_escuro</item>
+        <item name="colorError">@color/erro</item>
+        <item name="android:colorBackground">@color/creme</item>
+        <item name="colorSurface">@color/creme</item>
+        <item name="colorOnSurface">@color/marrom_escuro</item>
+        <item name="colorOnSurfaceVariant">@color/texto_suave</item>
+        <item name="colorOutline">@color/roxo_secundario</item>
+        <item name="android:statusBarColor" tools:targetApi="l">@color/roxo_profundo</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="fontFamily">@font/nunito</item>
+        <item name="materialButtonStyle">@style/Widget.Gato.Button</item>
+        <item name="chipStyle">@style/Widget.Gato.Chip</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Gato.Dialog</item>
+    </style>
+
+    <style name="Theme.LibRaTimBum" parent="Base.Theme.LibRaTimBum" />
+
+    <style name="ThemeOverlay.Gato.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/roxo_secundario</item>
+        <item name="colorSurface">@color/creme</item>
+        <item name="android:fontFamily">@font/nunito</item>
+    </style>
+
+    <!-- Botão principal: dourado com texto roxo (contraste ~9:1). -->
+    <style name="Widget.Gato.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/amarelo_dourado</item>
+        <item name="android:textColor">@color/roxo_profundo</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="cornerRadius">26dp</item>
+        <item name="iconTint">@color/roxo_profundo</item>
+    </style>
+
+    <!-- Botão secundário: roxo com texto creme. -->
+    <style name="Widget.Gato.Button.Roxo">
+        <item name="backgroundTint">@color/roxo_secundario</item>
+        <item name="android:textColor">@color/creme</item>
+        <item name="iconTint">@color/creme</item>
+    </style>
+
+    <style name="Widget.Gato.Button.Contorno" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/roxo_profundo</item>
+        <item name="strokeColor">@color/roxo_secundario</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="iconTint">@color/roxo_profundo</item>
+    </style>
+
+    <style name="Widget.Gato.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="chipStrokeColor">@color/roxo_secundario</item>
+        <item name="chipMinHeight">40dp</item>
+    </style>
+
+    <style name="Text.Gato.Titulo" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/baloo2_bold</item>
+        <item name="fontFamily">@font/baloo2_bold</item>
+        <item name="android:textColor">@color/roxo_profundo</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+
+    <style name="Text.Gato.Subtitulo" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/baloo2_bold</item>
+        <item name="fontFamily">@font/baloo2_bold</item>
+        <item name="android:textColor">@color/roxo_profundo</item>
+        <item name="android:textSize">19sp</item>
+    </style>
+
+    <style name="Text.Gato.Corpo" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="android:textColor">@color/marrom_escuro</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <style name="Text.Gato.Legenda" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/nunito</item>
+        <item name="android:textColor">@color/texto_suave</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="Gato.NavIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/roxo_secundario</item>
+    </style>
+
+    <!-- Cabeçalho roxo com estrelas usado no topo das telas. -->
+    <style name="Gato.Cabecalho" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/bg_hero</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:paddingTop">20dp</item>
+        <item name="android:paddingBottom">20dp</item>
+    </style>
+
+    <style name="Gato.CabecalhoTitulo" parent="">
+        <item name="android:textAppearance">@style/Text.Gato.Titulo</item>
+        <item name="android:textColor">@color/creme</item>
+    </style>
+
+    <style name="Gato.Secao" parent="">
+        <item name="android:textAppearance">@style/Text.Gato.Subtitulo</item>
+        <item name="android:layout_marginTop">24dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+
+    <style name="Gato.Cartao" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">14dp</item>
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardCornerRadius">18dp</item>
+        <item name="cardElevation">1dp</item>
+        <item name="strokeColor">@color/creme_escuro</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+
+    <style name="Gato.Campo" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:background">@drawable/bg_entrada</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:textColor">@color/marrom_escuro</item>
+        <item name="android:textColorHint">@color/texto_suave</item>
+    </style>
+
+    <style name="Gato.Rotulo" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:textColor">@color/roxo_profundo</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

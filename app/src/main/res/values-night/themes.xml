@@ -1,0 +1,3 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- O tema da biblioteca é o mesmo no modo noturno; o estilo vem de values/themes.xml. -->
+</resources>

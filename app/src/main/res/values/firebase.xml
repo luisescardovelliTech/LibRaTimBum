@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Configuração do Firebase (projeto "libratimbum"). São os mesmos valores que o plugin
+  google-services geraria a partir do google-services.json; o FirebaseInitProvider lê
+  estes nomes e inicializa o Firebase sozinho. Não são segredos: o acesso aos dados é
+  controlado pelas regras do Firestore (ver firestore.rules na raiz do projeto).
+-->
+<resources>
+    <string name="google_app_id" translatable="false">1:371990615603:android:456b189f448c33ae25b546</string>
+    <string name="gcm_defaultSenderId" translatable="false">371990615603</string>
+    <string name="project_id" translatable="false">libratimbum</string>
+    <string name="google_api_key" translatable="false">AIzaSyD1gnEikml5LaNpeAPnWuCUdMEY35dHSZ8</string>
+    <string name="default_web_client_id" translatable="false">371990615603-978ls2brt97fprg5hp5g1s0kr2ldt11c.apps.googleusercontent.com</string>
+</resources>

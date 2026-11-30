@@ -1,0 +1,163 @@
+<resources>
+    <string name="app_name">Biblioteca do Gato Pintado</string>
+    <string name="gato_nome">Gato Pintado</string>
+
+    <!-- Notificações -->
+    <string name="notif_canal">Processamento de livros</string>
+    <string name="notif_canal_desc">Mostra o progresso enquanto os livros são lidos e indexados.</string>
+    <string name="notif_processando">Organizando a estante…</string>
+
+    <!-- Navegação -->
+    <string name="nav_inicio">Início</string>
+    <string name="nav_biblioteca">Biblioteca</string>
+    <string name="nav_conversas">Conversas</string>
+    <string name="nav_ajustes">Ajustes</string>
+    <string name="voltar">Voltar</string>
+
+    <!-- Início -->
+    <string name="home_ola">Olá! Que bom ter você por aqui!</string>
+    <string name="home_lema">Pode me perguntar o que quiser sobre os livros da sua biblioteca!</string>
+    <string name="home_estante_vazia">Sua estante ainda está vazia</string>
+    <plurals name="home_contagem">
+        <item quantity="one">%d livro na estante</item>
+        <item quantity="other">%d livros na estante</item>
+    </plurals>
+    <string name="home_conversar">Conversar com o Gato</string>
+    <string name="home_adicionar">Adicionar livro</string>
+    <string name="home_recentes">Chegaram há pouco</string>
+    <string name="home_ver_biblioteca">Ver biblioteca inteira</string>
+    <string name="home_vazio">Já preparou sua próxima aventura literária? Adicione seu primeiro PDF e eu leio tudinho para conversarmos.</string>
+
+    <!-- Biblioteca -->
+    <string name="biblioteca_titulo">Minha biblioteca</string>
+    <string name="biblioteca_buscar">Buscar por título ou autor</string>
+    <string name="filtro_todos">Todos</string>
+    <string name="filtro_prontos">Prontos</string>
+    <string name="filtro_processando">Processando</string>
+    <string name="filtro_falhas">Com falha</string>
+    <string name="ordem_recentes">Recentes</string>
+    <string name="ordem_titulo">Título A–Z</string>
+    <string name="ordem_autor">Autor A–Z</string>
+    <string name="ordenar">Ordenar: %s</string>
+    <string name="mostrar_grade">Mostrar em grade</string>
+    <string name="mostrar_lista">Mostrar em lista</string>
+    <string name="biblioteca_vazia">Nenhum livro por aqui ainda. Toque em \"Adicionar livro\" para encher a estante!</string>
+    <string name="biblioteca_sem_resultado">Nenhum livro combina com essa busca.</string>
+    <string name="autor_desconhecido">Autor desconhecido</string>
+    <plurals name="paginas">
+        <item quantity="one">%d página</item>
+        <item quantity="other">%d páginas</item>
+    </plurals>
+    <string name="paginas_desconhecidas">Páginas: lendo…</string>
+    <string name="capa_de">Capa de %s</string>
+
+    <!-- Status -->
+    <string name="status_pending">Na fila</string>
+    <string name="status_extracting">Lendo as páginas</string>
+    <string name="status_chunking">Separando os trechos</string>
+    <string name="status_embedding">Aprendendo o conteúdo</string>
+    <string name="status_indexing">Organizando a estante</string>
+    <string name="status_processed">Pronto</string>
+    <string name="status_failed">Com falha</string>
+
+    <!-- Importação -->
+    <plurals name="importando">
+        <item quantity="one">Levando %d livro para a estante…</item>
+        <item quantity="other">Levando %d livros para a estante…</item>
+    </plurals>
+    <plurals name="importados">
+        <item quantity="one">%d livro adicionado! Vou ler com calma.</item>
+        <item quantity="other">%d livros adicionados! Vou ler com calma.</item>
+    </plurals>
+
+    <!-- Detalhes -->
+    <string name="detalhes_conversar">Conversar sobre este livro</string>
+    <string name="detalhes_pesquisar">Pesquisar neste livro</string>
+    <string name="detalhes_abrir">Abrir PDF</string>
+    <string name="detalhes_reprocessar">Reprocessar</string>
+    <string name="detalhes_remover">Remover da biblioteca</string>
+    <string name="detalhes_descricao">Descrição</string>
+    <string name="detalhes_sem_descricao">Ainda não tenho uma descrição deste livro. Ela aparece quando a leitura terminar.</string>
+    <string name="detalhes_info">Ficha do livro</string>
+    <string name="detalhes_arquivo">Arquivo: %s</string>
+    <string name="detalhes_tamanho">Tamanho: %s</string>
+    <string name="detalhes_importado">Importado em: %s</string>
+    <string name="detalhes_trechos">Trechos indexados: %1$d (%2$d com busca por significado)</string>
+    <string name="detalhes_sem_app_pdf">Nenhum app para abrir PDF foi encontrado no aparelho.</string>
+    <string name="detalhes_remover_titulo">Remover \"%s\"?</string>
+    <string name="detalhes_remover_msg">O PDF, os trechos indexados e as citações deste livro serão apagados do aparelho.</string>
+    <string name="detalhes_reprocessando">Vou reler o livro do começo!</string>
+    <string name="remover">Remover</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="pesquisar">Pesquisar</string>
+    <string name="pesquisa_dica">Palavra, nome ou frase</string>
+    <string name="pesquisa_vazia">Nada encontrado para \"%s\" neste livro.</string>
+    <string name="pesquisa_resultados">Encontrei em \"%s\"</string>
+    <string name="fechar">Fechar</string>
+
+    <!-- Chat -->
+    <string name="chat_escopo_biblioteca">Toda a biblioteca</string>
+    <string name="chat_escopo_livro">Sobre: %s</string>
+    <string name="chat_escolher_escopo">Sobre o que vamos conversar?</string>
+    <string name="chat_mudar_escopo">Mudar o assunto da conversa</string>
+    <string name="chat_dica">Pergunte ao Gato Pintado…</string>
+    <string name="chat_enviar">Enviar pergunta</string>
+    <string name="chat_boas_vindas">Olá! Que bom ter você por aqui! Já preparou sua próxima aventura literária? Pode me perguntar o que quiser sobre os livros da sua biblioteca!</string>
+    <string name="chat_boas_vindas_livro">Vamos abrir \"%s\" juntos? Pode me perguntar o que quiser sobre ele!</string>
+    <string name="chat_pensando">Pensando…</string>
+    <string name="chat_pesquisando">Pesquisando nas estantes…</string>
+    <string name="chat_pesquisando_livro">Folheando \"%s\"…</string>
+    <string name="chat_lendo">Consultando %1$d trechos de %2$d livro(s)…</string>
+    <string name="chat_lendo_nada">Não achei trechos parecidos… pensando no que dizer</string>
+    <string name="chat_recomendando">Preparando uma recomendação…</string>
+    <string name="chat_respondendo">Escrevendo a resposta…</string>
+    <string name="chat_fontes">Fontes consultadas</string>
+    <string name="chat_ver_detalhes">Ver detalhes</string>
+    <string name="chat_motivo">Por que: %s</string>
+    <string name="chat_tentar">Tentar de novo</string>
+    <string name="chat_livro_removido">Este livro não está mais na biblioteca.</string>
+    <string name="sugestao_1">Sobre o que você pode me ensinar hoje?</string>
+    <string name="sugestao_2">Encontre um livro sobre magia.</string>
+    <string name="sugestao_3">Qual livro fala sobre aventuras?</string>
+    <string name="sugestao_4">Quais livros possuem assuntos semelhantes?</string>
+    <string name="sugestao_5">Explique um conceito de um dos meus livros.</string>
+    <string name="sugestao_6">Compare dois livros da minha biblioteca.</string>
+
+    <!-- Histórico -->
+    <string name="historico_titulo">Conversas</string>
+    <string name="historico_nova">Nova conversa</string>
+    <string name="historico_vazio">Nenhuma conversa ainda. Que tal começar uma? Eu adoro um bom papo sobre livros!</string>
+    <string name="historico_excluir">Excluir conversa</string>
+    <string name="historico_excluir_msg">Excluir \"%s\"? As mensagens serão apagadas deste aparelho.</string>
+    <string name="historico_datas">Criada em %1$s · última em %2$s</string>
+    <string name="excluir">Excluir</string>
+
+    <!-- Configurações -->
+    <string name="config_titulo">Ajustes</string>
+    <string name="config_nuvem">Conta Google e nuvem</string>
+    <string name="config_nuvem_desconectado">Entre com sua conta Google para guardar uma cópia da ficha dos livros e das conversas no Firestore. Os PDFs continuam só no aparelho.</string>
+    <string name="config_nuvem_conectado">Conectado como %s. Livros e conversas estão sendo copiados para a nuvem.</string>
+    <string name="config_entrar_google">Entrar com Google</string>
+    <string name="config_sair_google">Sair da conta</string>
+    <string name="config_login_ok">Pronto! Sua biblioteca agora tem uma cópia na nuvem.</string>
+    <string name="config_login_falhou">Não consegui entrar com o Google: %s</string>
+    <string name="config_pesquisa">Parâmetros de pesquisa</string>
+    <string name="config_chunk">Tamanho do trecho (caracteres)</string>
+    <string name="config_overlap">Sobreposição entre trechos</string>
+    <string name="config_topk">Trechos enviados por pergunta</string>
+    <string name="config_pesquisa_nota">Tamanho e sobreposição valem para livros importados ou reprocessados depois da mudança.</string>
+    <string name="config_salvar_parametros">Salvar parâmetros</string>
+    <string name="config_parametros_ok">Parâmetros salvos.</string>
+    <string name="config_dados">Seus dados</string>
+    <string name="config_apagar_conversas">Apagar todas as conversas</string>
+    <string name="config_apagar_livros">Apagar todos os livros</string>
+    <string name="config_apagar_conversas_msg">Todo o histórico de conversas será apagado deste aparelho.</string>
+    <string name="config_apagar_livros_msg">Todos os PDFs, trechos indexados e citações serão apagados deste aparelho.</string>
+    <string name="config_apagado">Pronto, apagado.</string>
+    <string name="apagar">Apagar</string>
+    <string name="config_privacidade">Privacidade</string>
+    <string name="config_privacidade_texto">Seus PDFs ficam na área privada do app e nunca são enviados inteiros. Para responder, só os trechos relevantes da pergunta são enviados à OpenRouter, que os processa em serviços externos de IA. Na indexação, os trechos são enviados para gerar os vetores de busca. Nada é incluído em backups na nuvem.</string>
+    <string name="config_sobre">Sobre</string>
+    <string name="config_versao">Versão %s</string>
+    <string name="config_homenagem">Homenagem de fã inspirada no Gato Pintado, sem associação oficial com o Castelo Rá-Tim-Bum. Ilustrações originais. Fontes Baloo 2 e Nunito sob a SIL Open Font License.</string>
+</resources>

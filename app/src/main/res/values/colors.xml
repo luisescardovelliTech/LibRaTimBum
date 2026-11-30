@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta da biblioteca mágica -->
+    <color name="roxo_profundo">#2E174B</color>
+    <color name="roxo_secundario">#70427F</color>
+    <color name="verde_magico">#4E8B62</color>
+    <color name="verde_escuro">#3D7050</color>
+    <color name="amarelo_dourado">#F4C542</color>
+    <color name="rosa">#B45D87</color>
+    <color name="rosa_escuro">#9A4A72</color>
+    <color name="creme">#FFF6DF</color>
+    <color name="creme_escuro">#F3E6C4</color>
+    <color name="marrom_escuro">#34251F</color>
+    <color name="madeira">#6B4A3A</color>
+    <color name="texto_suave">#5C4A57</color>
+    <color name="erro">#A33A3A</color>
+</resources>

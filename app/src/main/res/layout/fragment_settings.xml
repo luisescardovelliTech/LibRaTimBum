@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            style="@style/Gato.Cabecalho"
+            android:text="@string/config_titulo"
+            android:textAppearance="@style/Text.Gato.Titulo"
+            android:textColor="@color/creme" />
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/carregando"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            android:visibility="invisible"
+            app:indicatorColor="@color/amarelo_dourado"
+            app:trackColor="@color/roxo_profundo" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="32dp">
+
+            <!-- Conta Google e nuvem -->
+            <com.google.android.material.card.MaterialCardView style="@style/Gato.Cartao">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/config_nuvem"
+                        android:textAppearance="@style/Text.Gato.Subtitulo" />
+
+                    <TextView
+                        android:id="@+id/nuvem_status"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:textAppearance="@style/Text.Gato.Legenda" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_entrar_google"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:text="@string/config_entrar_google" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_sair_google"
+                        style="@style/Widget.Gato.Button.Contorno"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/config_sair_google" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Pesquisa -->
+            <com.google.android.material.card.MaterialCardView style="@style/Gato.Cartao">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/config_pesquisa"
+                        android:textAppearance="@style/Text.Gato.Subtitulo" />
+
+                    <TextView
+                        style="@style/Gato.Rotulo"
+                        android:labelFor="@id/chunk"
+                        android:text="@string/config_chunk" />
+
+                    <EditText
+                        android:id="@+id/chunk"
+                        style="@style/Gato.Campo"
+                        android:autofillHints=""
+                        android:inputType="number" />
+
+                    <TextView
+                        style="@style/Gato.Rotulo"
+                        android:labelFor="@id/overlap"
+                        android:text="@string/config_overlap" />
+
+                    <EditText
+                        android:id="@+id/overlap"
+                        style="@style/Gato.Campo"
+                        android:autofillHints=""
+                        android:inputType="number" />
+
+                    <TextView
+                        style="@style/Gato.Rotulo"
+                        android:labelFor="@id/topk"
+                        android:text="@string/config_topk" />
+
+                    <EditText
+                        android:id="@+id/topk"
+                        style="@style/Gato.Campo"
+                        android:autofillHints=""
+                        android:inputType="number" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/config_pesquisa_nota"
+                        android:textAppearance="@style/Text.Gato.Legenda"
+                        android:textSize="13sp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_salvar_parametros"
+                        style="@style/Widget.Gato.Button.Roxo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:text="@string/config_salvar_parametros" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Dados -->
+            <com.google.android.material.card.MaterialCardView style="@style/Gato.Cartao">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/config_dados"
+                        android:textAppearance="@style/Text.Gato.Subtitulo" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_apagar_conversas"
+                        style="@style/Widget.Gato.Button.Contorno"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/config_apagar_conversas"
+                        app:icon="@drawable/ic_delete" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_apagar_livros"
+                        style="@style/Widget.Gato.Button.Contorno"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/config_apagar_livros"
+                        android:textColor="@color/erro"
+                        app:icon="@drawable/ic_delete"
+                        app:iconTint="@color/erro"
+                        app:strokeColor="@color/erro" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Privacidade e sobre -->
+            <com.google.android.material.card.MaterialCardView style="@style/Gato.Cartao">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/config_privacidade"
+                        android:textAppearance="@style/Text.Gato.Subtitulo" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="@string/config_privacidade_texto"
+                        android:textAppearance="@style/Text.Gato.Corpo"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/config_sobre"
+                        android:textAppearance="@style/Text.Gato.Subtitulo" />
+
+                    <TextView
+                        android:id="@+id/versao"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/Text.Gato.Corpo" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:text="@string/config_homenagem"
+                        android:textAppearance="@style/Text.Gato.Legenda"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

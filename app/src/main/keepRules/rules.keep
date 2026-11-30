@@ -1,0 +1,7 @@
+# Regras R8 do projeto (a otimização está desligada no release; ficam prontas para quando ligar).
+
+# DTOs da OpenRouter são lidos/escritos pelo Gson via reflexão.
+-keep class com.luistech.libratimbum.ai.openrouter.OpenRouterDtos$* { *; }
+
+# PDFBox referencia um decodificador JPEG2000 opcional que não é empacotado.
+-dontwarn com.gemalto.jp2.**
